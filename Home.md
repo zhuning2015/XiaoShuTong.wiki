@@ -1,0 +1,8 @@
+Welcome to the XiaoShuTong wiki!
+
+XiaoShuTong(小书童) is an app to help academics from a beginner to a master.
+It helps academics manager their papers, monitor their submitted papers and communicate with
+the other researchers in their field. And their published papers and discussions in the app
+can be exported in a specficed format to a pdf or word document.
+
+Now the project is being migrated into Gradle project...
